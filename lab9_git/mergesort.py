@@ -21,9 +21,9 @@ def merge_sort4(m):
     first = m[:leftMiddle]
     second = m[leftMiddle:middle]
     third = m[middle:rightMiddle]
-    last = m[rightMiddle:]
+    fourth = m[rightMiddle:]
     first = merge_sort4(first)
     second = merge_sort4(second)
     third = merge_sort4(third)
-    last = merge_sort4(last)
-    return list(merge(first, second, third, last))
+    fourth = merge_sort4(fourth)
+    return list(merge(first, second, third, fourth))
