@@ -11,3 +11,10 @@ void bubble_sort(int arr[], int n) {
 }
 // Comment 1
 // Comment 2
+
+#include <stdio.h>
+int main() {
+    int a[] = {4, 2};
+    bubble_sort(a, 3);
+    return 0;
+}
