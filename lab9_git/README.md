@@ -25,3 +25,14 @@
 
 ## 6. Граф ветвлений и слияний
 <img width="1000" height="801" alt="image" src="https://github.com/user-attachments/assets/ed2f49d5-9c9d-4561-9eb2-cde869008bb0" />
+
+## 7. Все остальные скриншоты о которых спрашивали в лабораторной 
+<img width="915" height="427" alt="image" src="https://github.com/user-attachments/assets/d21877c9-9b9d-41ae-b1a1-555309bf64f6" />
+<img width="917" height="497" alt="image" src="https://github.com/user-attachments/assets/e2bbca92-6975-4b77-ac16-e393fd0e26b8" />
+<img width="916" height="492" alt="image" src="https://github.com/user-attachments/assets/e7db7625-9150-4854-b38f-9563ba6b30d3" />
+<img width="886" height="430" alt="image" src="https://github.com/user-attachments/assets/f22a2a62-12ae-4ea1-bddd-86c3191c3c57" />
+<img width="925" height="427" alt="image" src="https://github.com/user-attachments/assets/afa4886c-86b3-4d3c-9e9f-b5d0859e7299" />
+
+
+
+
